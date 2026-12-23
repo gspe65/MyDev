@@ -1,3 +1,5 @@
+Lo sviluppo continua su [`gilan65/MyDev`](https://github.com/gilan65/MyDev).
+
 # MyDev
 
 Un ambiente di sviluppo portabile per Windows, pensato per i laboratori scolastici e per i PC di casa: si copia su disco o su una chiavetta e non richiede diritti di amministratore. Contiene VSCodium, i compilatori C `gcc` e `clang` con il debugger, Python, l'ambiente POSIX di MSYS2, Neovim, Nginx, AlgoDesign e il browser Chromium, costruito senza i codec coperti da brevetti. La variante **estesa** aggiunge Rust, `git`, `gh` e il codice di un corso sui puntatori.
